@@ -1,23 +1,44 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:88C0D0&height=220&section=header&text=Hi%20There,%20I'm%20Harz%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20|%20Full%20Stack%20Developer&descAlignY=55&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:88C0D0&height=220&section=header&text=Hi%20There,%20I'm%20Harsha%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20|%20Full%20Stack%20Developer&descAlignY=55&descSize=18" />
 </p>
 
 <!-- Typing intro -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=88C0D0&center=true&vCenter=true&width=600&lines=Third-year+B.Tech+AI+%26+Data+Science+Student;Hackathon+Enthusiast+(10%2B+competitions);Google+Gemini+Campus+Ambassador;Building+AI-powered+apps+one+hack+at+a+time" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=88C0D0&center=true&vCenter=true&width=650&lines=Third-year+B.Tech+AI+%26+Data+Science+Student;Hackathon+Enthusiast+(10%2B+competitions);Google+Gemini+Campus+Ambassador;Building+AI-powered+apps+one+hack+at+a+time" />
+</p>
+
+<p align="center">
+  <a href="mailto:rjharsha912@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/harsha-r-j-678363331"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/rjharsha0902/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Third-year B.Tech student in **Artificial Intelligence & Data Science**
+- 🎓 Third-year B.Tech student in **Artificial Intelligence & Data Science**, Karpagam College of Engineering
 - 🏆 Active **hackathon participant** — 10+ competitions and counting
-- 🤖 **Google Gemini Campus Ambassador** — host monthly "Fun Night" build events
-- 🧠 Mentored by faculty on tech stack & AI/ML direction
-- 💬 Ask me about **Flutter, React Native, FastAPI, LangGraph, Gemini/Claude APIs**
-- 📫 Reach me: **your-email@example.com**
+- 🤖 **Google Gemini Campus Ambassador** — host monthly "Fun Night" build events on campus
+- 🧩 Building across **Flutter, React Native, FastAPI, LangGraph, Claude & Gemini APIs**
+- 📈 Practicing DSA regularly & sharpening problem-solving on LeetCode
+- 📫 Reach me at **rjharsha912@gmail.com**
+
+---
+
+### 🧪 Featured Projects
+
+| Project | What it does |
+|---|---|
+| **SafeWitness** | Flutter offline evidence vault with blockchain anchoring & AI-generated FIRs |
+| **CredVantage** | AI/ML-driven MSME Financial Health Score — built for IDBI Innovate Hackathon |
+| **GrievAI** | AI-powered civic grievance redressal system |
+| **Smart Mirror Health Analyzer** | Contactless daily health monitoring device — built for HackArena 2026 |
+| **SCI-02 Energy Monitoring** | Smart building energy monitoring system — GDTA Chaos & Clarity Hackathon |
+| **BroadMind AI** | AI learning companion with a multi-layer memory architecture |
+
+*(Add repo links once pushed — replace `#` below with actual URLs)*
 
 ---
 
@@ -52,7 +73,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub & LeetCode Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=nord&hide_border=true&count_private=true" />
@@ -64,6 +85,10 @@
 </p>
 
 <p align="center">
+  <img src="https://leetcard.jacoblin.cool/rjharsha0902?theme=nord&font=Fira%20Code&ext=heatmap" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=your-github-username&theme=nord&no-frame=true&row=1&column=6" />
 </p>
 
@@ -72,10 +97,9 @@
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://instagram.com/your-handle"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://stackoverflow.com/users/your-id"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" /></a>
-  <a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="mailto:rjharsha912@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/harsha-r-j-678363331"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/rjharsha0902/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
 <p align="center">

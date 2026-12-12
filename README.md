@@ -1,10 +1,10 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:88C0D0&height=200&section=header&text=Harsha%20R%20J&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20|%20Full-Stack%20%2B%20Applied%20AI%20Builder&descAlignY=58&descSize=17" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:88C0D0&height=200&section=header&text=Harsha%20R%20J&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=I%20build%20AI%20products%20that%20solve%20real-world%20problems&descAlignY=58&descSize=17" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=88C0D0&center=true&vCenter=true&width=700&lines=Top+25%2F500%2B+at+HackArena+2.0+%E2%80%94+Team+Neural+Nexus;10%2B+Hackathons+%7C+Google+Gemini+Campus+Ambassador;Shipping+AI+products+across+Flutter%2C+FastAPI+%26+LangGraph;Currently%3A+ML+forecasting+engine+for+AIgnition+2026" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=88C0D0&center=true&vCenter=true&width=700&lines=Top+25+out+of+500%2B+teams+at+HackArena+2.0;10%2B+hackathons+%7C+Google+Gemini+Campus+Ambassador;AI+for+safety%2C+finance%2C+health+%26+energy;Currently%3A+building+a+sales+forecasting+engine+(AIgnition+2026)" />
 </p>
 
 <p align="center">
@@ -13,86 +13,84 @@
   <a href="https://leetcode.com/u/rjharsha0902/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=for-the-badge&color=88C0D0" />
-</p>
+---
+
+## 👋 Hi, I'm Harsha
+
+I'm a third-year **AI & Data Science** student at Karpagam College of Engineering.
+I take a real problem, build a working AI product around it, and ship it, usually within a 24 to 72 hour hackathon clock.
+
+**In short:**
+
+| | |
+|---|---|
+| 🏆 **Best result** | Top 25 out of 500+ teams, HackArena 2.0 (Team Neural Nexus) |
+| 🧪 **Experience** | 10+ hackathons across civic tech, fintech, healthtech and IoT |
+| 🎤 **Community** | Google Gemini Campus Ambassador. I host a monthly *Fun Night* where students build something creative with a Gemini feature |
+| 🔨 **Right now** | ML forecasting tool that predicts marketing performance for digital agencies (AIgnition 2026, by NetElixir) |
+| 📈 **Daily habit** | Practising DSA in Java on LeetCode |
 
 ---
 
-### 👋 About Me
+## 🧪 Featured Projects
 
-I'm a third-year **AI & Data Science** student at Karpagam College of Engineering who builds fast — usually against a hackathon clock. Instead of tutorial-level demos, I ship products with real constraints: offline-first evidence vaults, blockchain-anchored audit trails, on-device ML, multi-agent pipelines.
+Each project: **the problem** → **what I built** → **tech used**.
 
-- 🏆 **Top 25 / 500+ teams** at HackArena 2.0 (Team Neural Nexus)
-- 🎤 **Google Gemini Campus Ambassador** — I design and host a monthly *Fun Night* build challenge that turns a Gemini feature into a campus-wide creative brief
-- 🧪 10+ hackathons shipped across civic tech, fintech, healthtech, and IoT
-- 🧠 Currently building an **ML forecasting engine** for digital marketing agencies (AIgnition 2026, hosted by NetElixir)
-- 📈 Sharpening DSA fundamentals in Java on LeetCode, daily
+### 🛡️ SafeWitness
+**Problem:** Victims of abuse often can't prove what happened, and evidence can be deleted or disputed.
+**What I built:** A mobile app that records encrypted audio + GPS even offline, stores a tamper-proof proof of it on blockchain, and drafts a police complaint (FIR) in regional languages. It also sends emergency alerts through three channels.
+**Tech:** `Flutter` `Ethereum (Sepolia) / Polygon (Amoy)` `Claude API` `Firebase`
+🔗 [Repo](#) · [Demo](#)
 
----
+### 💳 CredVantage
+**Problem:** Small businesses (MSMEs) struggle to get loans because they have no traditional credit history.
+**What I built:** A scoring engine that combines GST, UPI, bank and EPFO data into one 0 to 100 "Financial Health Score", with a clear explanation of *why* the score is what it is. Built for the IDBI Innovate Hackathon.
+**Tech:** `FastAPI` `XGBoost` `SHAP` `React` `Tailwind`
+🔗 [Repo](#) · [Demo](#)
 
-### 🧪 Featured Builds
+### ⚡ VoltEye (SCI-02)
+**Problem:** Old buildings waste electricity and nobody notices until the bill arrives.
+**What I built:** A low-cost sensor system that watches live power usage, flags unusual spikes automatically, and keeps a tamper-proof audit log. Built for GDTA Chaos & Clarity Hackathon 2026.
+**Tech:** `ESP32` `Isolation Forest / LSTM` `FastAPI` `Solidity (Polygon)`
+🔗 [Repo](#) · [Demo](#)
 
-<table>
-<tr><th>Project</th><th>What it does</th><th>Stack</th></tr>
+### 🪞 Smart Mirror Health Analyzer
+**Problem:** Daily health check-ups are skipped because they take effort.
+**What I built:** A mirror with a camera that scans your face each morning (vitals, skin, fatigue) and explains the results in plain language. It runs fully offline, so your data stays private. Shortlisted at HackArena 2026.
+**Tech:** `MobileNetV2` `MediaPipe` `Phi-3 Mini (Ollama)` `Flask`
+🔗 [Repo](#) · [Demo](#)
 
-<tr>
-<td><b>SafeWitness</b></td>
-<td>Offline evidence vault for women/child safety — encrypted audio + GPS capture, blockchain-anchored proof of authenticity, AI-generated FIR drafts in regional languages, triple-layer emergency alerting.</td>
-<td>Flutter · Ethereum Sepolia/Polygon Amoy · Claude API · Firebase</td>
-</tr>
+### 🏛️ GrievAI
+**Problem:** Citizens' complaints reach the wrong department or get lost.
+**What I built:** A system that reads a complaint, understands its meaning, routes it to the right department and summarises it automatically.
+**Tech:** `React` `Vite` `FastAPI` `DistilBERT / RoBERTa` `FAISS`
+🔗 [Repo](#) · [Demo](#)
 
-<tr>
-<td><b>CredVantage</b></td>
-<td>MSME credit evaluation engine — fuses GST, UPI, Account Aggregator & EPFO data into a 0–100 explainable Financial Health Score. Built for IDBI Innovate Hackathon.</td>
-<td>FastAPI · XGBoost + rules engine · SHAP · React/Tailwind</td>
-</tr>
-
-<tr>
-<td><b>VoltEye (SCI-02)</b></td>
-<td>Retrofit-friendly IoT energy monitoring for buildings — anomaly detection on live power draw, blockchain-anchored audit trail. GDTA Chaos & Clarity Hackathon 2026.</td>
-<td>ESP32 · Isolation Forest/LSTM · FastAPI · Solidity (Polygon)</td>
-</tr>
-
-<tr>
-<td><b>Smart Mirror Health Analyzer</b></td>
-<td>Contactless daily health scan via mirror-mounted camera — vitals, skin condition, fatigue tracking, fully offline with a local SLM generating natural-language reports. Shortlisted, HackArena 2026.</td>
-<td>MobileNetV2 · MediaPipe · Phi-3 Mini (Ollama) · Flask</td>
-</tr>
-
-<tr>
-<td><b>GrievAI</b></td>
-<td>AI-powered civic grievance redressal system with semantic complaint routing and automated summarization.</td>
-<td>React/Vite · FastAPI · DistilBERT/RoBERTa · FAISS</td>
-</tr>
-
-<tr>
-<td><b>BroadMind AI</b></td>
-<td>AI learning companion built around a multi-layer memory architecture for long-term personalized tutoring.</td>
-<td>LangGraph · Claude API</td>
-</tr>
-
-</table>
+### 🧠 BroadMind AI
+**Problem:** Most AI tutors forget you after each chat.
+**What I built:** A learning companion with layered memory, so it remembers what you learned and adapts to you over time.
+**Tech:** `LangGraph` `Claude API`
+🔗 [Repo](#) · [Demo](#)
 
 <details>
 <summary><b>More builds & hackathon runs</b></summary>
 <br>
 
-| Project | Highlight |
+| Project | What it does |
 |---|---|
-| **TrustLens AI** | Document fraud detection — OCR + Error Level Analysis inside a multi-agent forensic pipeline (24-hr hackathon) |
-| **OneHop** | AI travel planner for India, ported from React/Vite → React Native/Expo, Gemini-powered conversational backend |
-| **OpsSentinel** | Autonomous SRE agent (Dynatrace + Gemini) — Google Cloud Rapid Agent Hackathon |
-| **AutoForge** | Hierarchical multi-agent SDLC orchestration — NVIDIA NIM + LangGraph, India Agentic AI Open Hackathon |
-| **AeroSense** | Offline edge-AI aircraft health monitoring for aerospace MRO — Tata Innovent Hackathon |
-| **LocalPulse** | Hyperlocal civic issue reporting app — reached Round 4, DevFusion 3.0 (IIT Bombay) |
-| **Shadow Runner / Blade Hand** | Gesture-controlled games built for fun with OpenCV + MediaPipe |
+| **TrustLens AI** | Detects fake or edited documents using OCR + image forensics (24-hr hackathon) |
+| **OneHop** | AI travel planner for India, powered by Gemini (React Native / Expo) |
+| **OpsSentinel** | AI agent that monitors and diagnoses server problems, like an automated on-call engineer (Google Cloud Rapid Agent Hackathon) |
+| **AutoForge** | Multiple AI agents that plan, code and test software together (NVIDIA NIM + LangGraph, India Agentic AI Open Hackathon) |
+| **AeroSense** | Offline AI that monitors aircraft health for maintenance teams (Tata Innovent Hackathon) |
+| **LocalPulse** | App to report local civic issues, reached Round 4 at DevFusion 3.0 (IIT Bombay) |
+| **Shadow Runner / Blade Hand** | Games you control with hand gestures (OpenCV + MediaPipe), built for fun |
 
 </details>
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 **Mobile & Frontend**
 <p>
@@ -124,28 +122,27 @@ I'm a third-year **AI & Data Science** student at Karpagam College of Engineerin
 
 ---
 
-### 📊 GitHub & LeetCode Stats
-
-> ⚠️ Replace `YOUR-GITHUB-USERNAME` below with your real GitHub handle for these to render.
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=nord&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=nord&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=nord&hide_border=true" />
-</p>
+## 📊 LeetCode
 
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/rjharsha0902?theme=nord&font=Fira%20Code&ext=heatmap" />
 </p>
 
+<!--
+GitHub stats: uncomment after replacing YOUR-GITHUB-USERNAME with your real handle.
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR-GITHUB-USERNAME&theme=nord&no-frame=true&row=1&column=6" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=nord&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=nord&hide_border=true" />
 </p>
+-->
 
 ---
+
+## 🤝 Let's Connect
+
+Hackathon team-up, project collab or internship, feel free to reach out.
+📧 [rjharsha912@gmail.com](mailto:rjharsha912@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/harsha-r-j-678363331)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:88C0D0,100:2E3440&height=100&section=footer" />
